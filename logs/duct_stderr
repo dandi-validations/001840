@@ -1,0 +1,48 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 02:26:49,977 [    INFO] Validating 19 files
+2026-12-13 02:26:50,277 [    INFO] [1/19] sub-03dpffish12/ses-01/sub-03dpffish12_ses-01_task-uvstim_FLUO.avi: OK
+2026-12-13 02:26:50,591 [    INFO] [2/19] sub-03dpffish12/ses-04/sub-03dpffish12_ses-04_task-uvstim_FLUO.avi: OK
+2026-12-13 02:26:50,919 [    INFO] [3/19] sub-03dpffish12/ses-02/sub-03dpffish12_ses-02_task-uvstim_FLUO.avi: OK
+2026-12-13 02:26:51,331 [    INFO] [4/19] sub-03dpffish12/ses-03/sub-03dpffish12_ses-03_task-uvstim_FLUO.avi: OK
+2026-12-13 02:26:59,919 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:26:59,996 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:27:00,211 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:27:00,452 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:27:00,846 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:27:04,843 [    INFO] [5/19] sub-03dpffish12/ses-05/sub-03dpffish12_ses-05_task-uvstim_FLUO.nwb: 3 issues
+2026-12-13 02:27:04,984 [    INFO] [6/19] sub-03dpffish11/ses-05/sub-03dpffish11_ses-05_task-uvstim_FLUO.avi: OK
+2026-12-13 02:27:05,160 [    INFO] [7/19] sub-03dpffish12/ses-01/sub-03dpffish12_ses-01_task-uvstim_FLUO.nwb: 3 issues
+2026-12-13 02:27:05,224 [    INFO] [8/19] sub-03dpffish11/ses-01/sub-03dpffish11_ses-01_task-uvstim_FLUO.avi: OK
+2026-12-13 02:27:05,311 [    INFO] [9/19] sub-03dpffish12/ses-04/sub-03dpffish12_ses-04_task-uvstim_FLUO.nwb: 3 issues
+2026-12-13 02:27:05,602 [    INFO] [10/19] sub-03dpffish12/ses-02/sub-03dpffish12_ses-02_task-uvstim_FLUO.nwb: 3 issues
+2026-12-13 02:27:05,663 [    INFO] [11/19] sub-03dpffish11/ses-04/sub-03dpffish11_ses-04_task-uvstim_FLUO.avi: OK
+2026-12-13 02:27:05,853 [    INFO] [12/19] sub-03dpffish12/ses-03/sub-03dpffish12_ses-03_task-uvstim_FLUO.nwb: 3 issues
+2026-12-13 02:27:05,926 [    INFO] [13/19] sub-03dpffish11/ses-02/sub-03dpffish11_ses-02_task-uvstim_FLUO.avi: OK
+2026-12-13 02:27:14,920 [    INFO] [14/19] sub-03dpffish11/ses-05/sub-03dpffish11_ses-05_task-uvstim_FLUO.nwb: 3 issues
+2026-12-13 02:27:14,982 [    INFO] [15/19] sub-03dpffish11/ses-03/sub-03dpffish11_ses-03_task-uvstim_FLUO.avi: OK
+2026-12-13 02:27:15,287 [    INFO] [16/19] sub-03dpffish11/ses-04/sub-03dpffish11_ses-04_task-uvstim_FLUO.nwb: 3 issues
+2026-12-13 02:27:15,465 [    INFO] [17/19] sub-03dpffish11/ses-01/sub-03dpffish11_ses-01_task-uvstim_FLUO.nwb: 3 issues
+2026-12-13 02:27:15,808 [    INFO] [18/19] sub-03dpffish11/ses-02/sub-03dpffish11_ses-02_task-uvstim_FLUO.nwb: 3 issues
+2026-12-13 02:27:15,918 [    INFO] [19/19] sub-03dpffish11/ses-03/sub-03dpffish11_ses-03_task-uvstim_FLUO.nwb: 3 issues
+2026-12-13 02:27:16,730 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 49
+By severity:
+  ERROR: 30
+  INFO: 19
+By validator:
+  dandi: 39
+  nwbinspector: 10
+By standard:
+  DANDI-LAYOUT: 39
+  N/A: 10
+2026-12-13 02:27:16,730 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.26.47Z-3925.log
+2026-12-13 02:27:17,415 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.27.17Z-7730.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
